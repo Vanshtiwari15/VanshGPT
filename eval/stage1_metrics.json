@@ -1,0 +1,7 @@
+{
+  "checkpoint": "stage1_final.pt",
+  "training_loss": 0.034825226617977025,
+  "validation_loss": 0.044433437194675206,
+  "validation_perplexity": 1.0454353872822841,
+  "context_length": 128
+}

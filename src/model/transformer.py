@@ -8,6 +8,8 @@ class GPT(nn.Module):
     def __init__(self, cfg):
         super().__init__()
 
+        self.block_size = cfg["context_length"] 
+
         ## token embedding + Positional embedding
         self.token_emb = nn.Embedding(cfg["vocab_size"], cfg["emb_dim"])
         self.pos_emb = nn.Embedding(cfg["context_length"], cfg["emb_dim"])
@@ -25,7 +27,7 @@ class GPT(nn.Module):
 
     def forward(self, idx):
         B, T = idx.shape
-        
+        assert T <= self.block_size
 
         ## Embedding
         tok_emb = self.token_emb(idx) # (B, T, C)

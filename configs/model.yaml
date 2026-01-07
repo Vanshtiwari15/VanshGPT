@@ -1,8 +1,14 @@
-# configs/test_model.yaml
-vocab_size: 50257
-emb_dim: 32
-context_length: 8
+# Tokenizer / vocab
+vocab_size: 50257          # GPT-2 vocab (tiktoken)
+context_length: 128        # small context for small book
+
+# Model size (INTENTIONALLY SMALL)
+n_layers: 4
 n_heads: 4
-n_layers: 2
+emb_dim: 256
+
+# Attention details
+qkv_bias: false            # GPT-2 style
+
+# Regularization
 drop_rate: 0.1
-qkv_bias: true

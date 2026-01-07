@@ -7,6 +7,7 @@ numpy>=1.23.0
 # ===============================
 # Tokenization & NLP utils
 # ===============================
+tiktoken
 regex
 tqdm
 
@@ -15,6 +16,7 @@ tqdm
 # ===============================
 pyyaml
 rich
+python-dotenv
 
 # ===============================
 # RAG / Vector Search
@@ -27,19 +29,16 @@ sentence-transformers
 # ===============================
 fastapi
 uvicorn
+pydantic
+requests
 
 # ===============================
-# Data Handling
+# Data Handling (optional but safe)
 # ===============================
 pandas
 scikit-learn
 
 # ===============================
-# Testing
+# Testing (optional)
 # ===============================
 pytest
-
-# ===============================
-# Optional (nice-to-have)
-# ===============================
-python-dotenv

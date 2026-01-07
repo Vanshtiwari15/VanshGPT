@@ -132,8 +132,3 @@ class TransformerBlock(nn.Module):
 
         return x
         # 2*4*768
-
-
-
-
-
